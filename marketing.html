@@ -1,261 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080b11">
-  <title>어디사니 - 학부모 중심 지역 정보와 이웃 이야기</title>
-  <meta name="description" content="공공 프로그램과 육아 장소를 살피고, 학부모 중심 커뮤니티에서 질문과 경험을 나눠보세요. 새 글을 쓸 때 선택할 수 있는 SOS 도움 요청도 알아보세요.">
-  <meta name="keywords" content="어디사니, 알쓸픽, 이웃톡, 지금썰, 공공 체험 프로그램, 육아히든카드, 부동산뉴스, 청약정보">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>어디사니 서비스 종료 안내</title>
+  <meta name="description" content="어디사니의 모든 서비스가 2026년 12월 29일 오후 11시 59분(한국 시간)에 종료됩니다. 자료 보관과 개인정보 문의 방법을 안내합니다.">
+  <link rel="icon" href="favicon.png" type="image/png">
   <link rel="canonical" href="https://eodisani.com/">
-  <link rel="icon" type="image/png" href="favicon.png">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="어디사니 - 학부모 중심 지역 정보와 이웃 이야기">
-  <meta property="og:description" content="아이와 함께하는 지역의 정보, 학부모 이웃의 질문과 경험을 한곳에서.">
-  <meta property="og:image" content="https://one-shot-one-map.s3.ap-northeast-2.amazonaws.com/kakao-talk/og_image_black.png">
+  <meta property="og:title" content="어디사니 서비스 종료 안내">
+  <meta property="og:description" content="2026년 12월 29일 23:59 (한국 시간) · 자료 보관과 개인정보 문의 안내">
   <meta property="og:url" content="https://eodisani.com/">
-  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/ionicons@5.5.2/dist/ionicons.min.css">
+  <meta property="og:image" content="https://eodisani.com/ios_icon.png">
   <style>
-    :root {
-      color-scheme: dark;
-      --background: #080b11;
-      --surface: #111720;
-      --surface-raised: #19222e;
-      --line: rgba(215, 229, 250, .13);
-      --text: #f4f7fc;
-      --muted: #a8b4c5;
-      --blue: #79b0ff;
-      --blue-strong: #3182f6;
-    }
+    :root { color-scheme: light; --ink: #17263b; --text: #394c62; --accent: #174faa; --line: #dce5ee; }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--background); color: var(--text); font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
-    a { color: inherit; }
-    button, a { -webkit-tap-highlight-color: transparent; }
-    a:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; }
-    ion-icon { vertical-align: -.16em; }
-    .container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
-    .site-header { position: sticky; top: 0; z-index: 10; background: rgba(8, 11, 17, .9); border-bottom: 1px solid var(--line); backdrop-filter: blur(20px); }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 800; font-size: 19px; letter-spacing: -.04em; text-decoration: none; }
-    .brand img { width: 32px; height: 32px; border-radius: 8px; }
-    .nav-links { display: flex; align-items: center; gap: 34px; }
-    .nav-links a { font-size: 14px; color: var(--muted); text-decoration: none; transition: color .2s; }
-    .nav-links a:hover { color: var(--text); }
-    .nav-links .nav-download { padding: 10px 17px; border-radius: 999px; background: var(--text); color: #111720; font-weight: 700; }
-    .nav-links .nav-download:hover { color: #111720; background: #dceaff; }
-    main section { scroll-margin-top: 88px; }
-    .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
-    .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 78% 43%, rgba(49, 130, 246, .19), transparent 45%), linear-gradient(140deg, rgba(32, 46, 66, .32), transparent 44%); }
-    .hero-grid { position: relative; min-height: 690px; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 44px; align-items: center; padding-block: 92px 110px; }
-    .eyebrow { color: var(--blue); font-size: 13px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 { font-size: clamp(48px, 5.4vw, 78px); line-height: 1.14; letter-spacing: -.065em; margin: 22px 0 26px; font-weight: 800; word-break: keep-all; }
-    .hero-copy { position: relative; z-index: 1; }
-    .hero-copy h1 strong { color: var(--blue); font-weight: inherit; }
-    .hero-copy > p { max-width: 510px; font-size: 19px; line-height: 1.8; color: var(--muted); word-break: keep-all; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-    .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 24px; border-radius: 12px; text-decoration: none; font-size: 15px; font-weight: 750; transition: transform .2s, background .2s, border-color .2s; }
-    .button:hover { transform: translateY(-2px); }
-    .button-primary { background: var(--blue-strong); color: #fff; }
-    .button-primary:hover { background: #196de5; }
-    .button-secondary { border: 1px solid var(--line); background: rgba(255,255,255,.035); }
-    .button-secondary:hover { border-color: rgba(121,176,255,.5); }
-    .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 28px; color: var(--muted); font-size: 13px; }
-    .hero-note ion-icon { color: var(--blue); font-size: 17px; }
-    .hero-note a { color: #c9ddff; text-underline-offset: 3px; }
-
-    /* Editorial illustration of the three product surfaces; not an app screenshot. */
-    .visual { position: relative; height: 535px; min-width: 0; display: flex; align-items: center; justify-content: center; }
-    .visual::before { content: ''; position: absolute; width: 430px; height: 430px; max-width: 85%; border: 1px solid rgba(121,176,255,.19); border-radius: 50%; box-shadow: 0 0 0 60px rgba(121,176,255,.025), 0 0 0 120px rgba(121,176,255,.018); }
-    .preview { position: relative; width: min(395px, 81%); border: 1px solid rgba(215,229,250,.23); border-radius: 29px; padding: 25px; background: #18212d; box-shadow: 0 35px 95px rgba(0,0,0,.38); transform: rotate(-3deg); }
-    .preview-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 19px; border-bottom: 1px solid var(--line); }
-    .preview-top strong { font-size: 20px; letter-spacing: -.04em; }
-    .preview-top span { color: var(--blue); font-size: 11px; font-weight: 700; }
-    .preview-caption { color: var(--muted); font-size: 13px; margin: 19px 0; }
-    .preview-panel { padding: 16px; border: 1px solid var(--line); border-radius: 15px; background: #202b39; }
-    .preview-panel h3 { font-size: 18px; line-height: 1.35; letter-spacing: -.035em; margin: 9px 0 6px; }
-    .preview-panel p { margin: 0; color: var(--muted); font-size: 12px; }
-    .preview-label { display: flex; align-items: center; gap: 7px; color: var(--blue); font-size: 12px; font-weight: 750; }
-    .preview-label ion-icon { font-size: 16px; }
-    .preview-bridge { display: flex; align-items: center; gap: 10px; margin: 10px 0 10px 15px; color: var(--blue); font-size: 11px; font-weight: 700; }
-    .preview-bridge::before { content: ''; width: 1px; height: 31px; background: var(--blue); opacity: .65; }
-    .preview-panel-talk { background: #243954; border-color: rgba(121,176,255,.4); }
-    .preview-tags { display: flex; gap: 6px; margin-top: 13px; }
-    .preview-tags span { padding: 4px 9px; border-radius: 6px; background: rgba(121,176,255,.13); color: #c4dcff; font-size: 11px; }
-    .visual-caption { position: absolute; bottom: 0; right: 0; color: #7e8da3; font-size: 11px; }
-
-    .section { padding-block: 112px; }
-    .section-heading { max-width: 700px; margin-bottom: 54px; }
-    .section-heading h2 { font-size: clamp(34px, 4vw, 54px); line-height: 1.23; letter-spacing: -.055em; margin: 15px 0 17px; word-break: keep-all; }
-    .section-heading p { color: var(--muted); font-size: 17px; word-break: keep-all; }
-    .experience { background: #0c1119; }
-    .experience-grid { display: grid; gap: 16px; grid-template-columns: 1.2fr 1fr 1fr; }
-    .experience-card { min-height: 330px; padding: 33px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); overflow: hidden; position: relative; }
-    .experience-card:first-child { background: linear-gradient(145deg, #18324f, #111c2a 68%); border-color: rgba(121,176,255,.28); }
-    .experience-card::after { content: ''; position: absolute; right: -62px; top: -62px; width: 200px; height: 200px; border: 1px solid rgba(121,176,255,.15); border-radius: 50%; box-shadow: 0 0 0 42px rgba(121,176,255,.035), 0 0 0 84px rgba(121,176,255,.025); }
-    .experience-card > * { position: relative; z-index: 1; }
-    .card-index { display: flex; justify-content: space-between; color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .06em; }
-    .card-index ion-icon { font-size: 23px; }
-    .experience-card h3 { font-size: 30px; letter-spacing: -.045em; line-height: 1.3; margin-bottom: 9px; }
-    .experience-card p { color: var(--muted); font-size: 15px; margin: 0; word-break: keep-all; }
-    .experience-card:first-child p { color: #c1d1e6; }
-    .detail-strip { margin-top: 26px; padding-top: 17px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px; color: #c3d7f1; font-size: 12px; }
-    .detail-strip span + span::before { content: '·'; margin-right: 10px; color: #6e829c; }
-    .sos-panel { margin-top: 18px; padding: 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 38px; align-items: center; scroll-margin-top: 88px; border: 1px solid rgba(121,176,255,.28); border-radius: 22px; background: linear-gradient(120deg, #14253a, #111922); }
-    .sos-panel h3 { margin: 12px 0 0; font-size: clamp(25px, 2.5vw, 35px); line-height: 1.35; letter-spacing: -.045em; word-break: keep-all; }
-    .sos-panel p { margin: 0; color: #c2cfdf; font-size: 15px; word-break: keep-all; }
-    .sos-panel small { display: block; margin-top: 10px; color: var(--muted); font-size: 13px; }
-    .flow { border-top: 1px solid var(--line); }
-    .flow-list { border-top: 1px solid var(--line); }
-    .flow-row { display: grid; grid-template-columns: 85px minmax(0, .7fr) minmax(0, 1.3fr); gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--line); align-items: center; }
-    .flow-row > span { font-size: 14px; color: var(--blue); font-weight: 700; }
-    .flow-row h3 { margin: 0; font-size: 22px; letter-spacing: -.03em; }
-    .flow-row p { margin: 0; color: var(--muted); font-size: 15px; }
-    .flow-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
-    .flow-tags span { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: #c4d7ee; font-size: 12px; }
-    .flow-note { margin: 21px 0 0; color: var(--muted); font-size: 13px; }
-    .questions { background: #0c1119; }
-    .faq { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .faq-item { border-top: 1px solid rgba(121,176,255,.55); padding: 22px 4px; }
-    .faq-item h3 { font-size: 18px; line-height: 1.45; margin-bottom: 13px; }
-    .faq-item p { color: var(--muted); margin-bottom: 0; font-size: 15px; }
-    .download { padding-block: 128px; text-align: center; border-top: 1px solid var(--line); background: radial-gradient(ellipse at 50% 100%, rgba(49,130,246,.14), transparent 60%); }
-    .download h2 { font-size: clamp(36px, 4.5vw, 58px); line-height: 1.25; letter-spacing: -.055em; margin: 16px 0; word-break: keep-all; }
-    .download p { color: var(--muted); font-size: 17px; margin-bottom: 36px; }
-    .store-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .store-link { display: flex; align-items: center; gap: 14px; padding: 13px 22px; min-width: 190px; min-height: 70px; border: 1px solid rgba(215,229,250,.24); border-radius: 13px; text-decoration: none; background: #151c27; text-align: left; transition: transform .2s, border-color .2s; }
-    .store-link:hover { transform: translateY(-3px); border-color: var(--blue); }
-    .store-link ion-icon { font-size: 29px; }
-    .store-link small { display: block; color: var(--muted); font-size: 11px; line-height: 1.3; }
-    .store-link strong { display: block; font-size: 18px; line-height: 1.3; }
-    footer { border-top: 1px solid var(--line); padding: 36px 0 42px; }
-    .footer-content { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 22px; }
-    .footer-links a { color: var(--muted); font-size: 13px; text-decoration: none; }
-    .footer-links a:hover { color: var(--text); }
-    .copyright { margin: 0; color: #77869b; font-size: 12px; }
-    @media (max-width: 1000px) {
-      .hero-grid { gap: 24px; }
-      .experience-grid { grid-template-columns: 1fr 1fr; }
-      .experience-card:first-child { grid-column: 1 / -1; min-height: 260px; }
+    body {
+      margin: 0; background: #f6f8fb; color: var(--ink); font: 1rem/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      word-break: keep-all; overflow-wrap: anywhere;
     }
-    @media (max-width: 740px) {
-      .container { width: min(100% - 36px, 520px); }
-      .nav { min-height: 66px; }
-      .nav-links { gap: 15px; }
-      .nav-links a:not(.nav-download) { display: none; }
-      .hero-grid { min-height: 0; grid-template-columns: 1fr; padding-block: 78px 70px; gap: 45px; }
-      h1 { font-size: clamp(42px, 10vw, 56px); }
-      .hero-copy > p { font-size: 17px; }
-      .visual { height: 455px; }
-      .preview { width: min(340px, 83%); padding: 19px; }
-      .section { padding-block: 78px; }
-      .section-heading { margin-bottom: 35px; }
-      .experience-grid, .faq { grid-template-columns: 1fr; }
-      .experience-card, .experience-card:first-child { min-height: 255px; grid-column: auto; }
-      .sos-panel { grid-template-columns: 1fr; gap: 17px; padding: 27px; }
-      .flow-row { grid-template-columns: 44px 1fr; gap: 7px 16px; padding: 25px 0; }
-      .flow-copy { grid-column: 2; }
-      .download { padding-block: 90px; }
-      .footer-content { align-items: flex-start; flex-direction: column; }
-    }
-    @media (max-width: 420px) {
-      .visual { height: 425px; }
-      .preview { width: 86%; }
-      .preview-panel { padding: 13px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header { display: flex; align-items: center; gap: 10px; padding: 36px 0 28px; font-size: 1.12rem; font-weight: 750; }
+    header img { border-radius: 10px; }
+    main { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: clamp(24px, 5vw, 48px); }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(1.75rem, 5vw, 2.35rem); line-height: 1.35; }
+    h2 { margin-bottom: 6px; font-size: 1.12rem; }
+    p { color: var(--text); }
+    .date { margin: 22px 0; padding: 18px 20px; border-radius: 14px; background: #edf4ff; color: var(--accent); }
+    .date > span { display: block; font-size: .9rem; }
+    time { font-weight: 750; font-size: clamp(1.08rem, 3.5vw, 1.36rem); }
+    time span { white-space: nowrap; }
+    section { margin-top: 24px; }
+    section:first-of-type { border-top: 1px solid var(--line); padding-top: 24px; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .mail { display: inline-block; font-weight: 700; padding: 6px 0; }
+    footer { display: flex; gap: 6px 18px; flex-wrap: wrap; padding: 22px 0 36px; font-size: .9rem; }
+    footer a { color: #495d73; }
+    @media (max-width: 540px) {
+      body { background: white; }
+      header { padding: 24px 0 30px; }
+      .wrap { padding: 0 20px; }
+      main { padding: 0; border: 0; }
+      .date { padding: 14px 16px; }
+      footer { margin-top: 24px; border-top: 1px solid var(--line); }
     }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="어디사니 처음으로"><img src="ios_icon.png" alt="">어디사니</a>
-      <nav class="nav-links" aria-label="주요 메뉴">
-        <a href="#features">서비스 소개</a>
-        <a href="#how-it-works">이용 방법</a>
-        <a class="nav-download" href="#download">앱 다운로드</a>
-      </nav>
-    </div>
-  </header>
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">학부모 중심 지역 커뮤니티</span>
-          <h1 id="hero-title">육아 정보부터<br><strong>학부모 이웃의 경험까지.</strong></h1>
-          <p>공공 프로그램과 육아 장소는 정보로 찾고, 키즈존·주차·유모차처럼 직접 겪어야 아는 건 학부모 중심 커뮤니티에서 묻고 나눠보세요.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#download"><ion-icon name="arrow-down-outline" aria-hidden="true"></ion-icon>앱 다운로드</a>
-            <a class="button button-secondary" href="#features">서비스 살펴보기 <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon></a>
-          </div>
-          <div class="hero-note"><ion-icon name="chatbubble-ellipses-outline" aria-hidden="true"></ion-icon><a href="#sos">질문 글에는 SOS 알림 요청도 선택할 수 있어요.</a></div>
-        </div>
-        <div class="visual" role="img" aria-label="알쓸픽에서 공공 프로그램과 육아 장소를 살펴보고 이웃톡에서 학부모 중심 질문과 SOS 알림 요청을 선택하는 가치 흐름의 개념도">
-          <div class="preview" aria-hidden="true">
-            <div class="preview-top"><strong>어디사니</strong><span>정보 + 학부모 이웃</span></div>
-            <p class="preview-caption">아이와 함께하는 지역을 알아가는 두 가지 시선</p>
-            <div class="preview-panel"><div class="preview-label"><ion-icon name="calendar-outline"></ion-icon>알쓸픽 / 정보</div><h3>프로그램 일정과 육아 장소를 살펴보고</h3><p>공공 프로그램은 캘린더 · 육아 장소는 지도</p></div>
-            <div class="preview-bridge">궁금한 건 물어보고</div>
-            <div class="preview-panel preview-panel-talk"><div class="preview-label"><ion-icon name="chatbubbles-outline"></ion-icon>이웃톡 / 학부모 중심 이야기</div><h3>육아와 생활의 질문을 나눠요</h3><p>지역별 질문과 투표, 건물별 대화</p><div class="preview-tags"><span>지역톡</span><span>SOS 알림 요청</span></div></div>
-          </div>
-          <span class="visual-caption">실제 게시물이나 앱 화면이 아닌 서비스 개념도입니다.</span>
-        </div>
+  <div class="wrap">
+    <header><img src="ios_icon.png" alt="" width="38" height="38">어디사니</header>
+    <main>
+      <h1>어디사니 서비스 종료 안내</h1>
+      <div class="date">
+        <span>전체 서비스 종료 일시 · 한국 시간</span>
+        <time datetime="2026-12-29T23:59:00+09:00">2026년 12월 29일 (화) <span>23:59</span></time>
       </div>
-    </section>
-
-    <section class="section experience" id="features" aria-labelledby="features-title">
-      <div class="container">
-        <div class="section-heading"><span class="eyebrow">아이와 함께하는 지역의 일상</span><h2 id="features-title">정보만으로 모르는 것까지,<br>학부모 중심의 이야기로.</h2><p>찾고 싶은 정보와 묻고 싶은 육아·생활 이야기를 같은 앱에서 살펴보세요. 건물 탐색은 필요할 때 선택할 수 있습니다.</p></div>
-        <div class="experience-grid">
-          <article class="experience-card"><div class="card-index"><span>01 / 알쓸픽</span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon></div><div><h3>무엇이 있는지,<br>언제 시작하는지.</h3><p>공공 체험 프로그램, 부동산뉴스, 청약정보를 캘린더나 지도에서 살펴보세요. 육아히든카드는 아이와 갈 만한 장소를 지도에서 찾을 수 있습니다.</p><div class="detail-strip"><span>공공 체험 프로그램</span><span>육아히든카드</span><span>뉴스 · 청약</span></div></div></article>
-          <article class="experience-card"><div class="card-index"><span>02 / 이웃톡</span><ion-icon name="people-outline" aria-hidden="true"></ion-icon></div><div><h3>학부모 중심의 질문,<br>이웃의 경험.</h3><p>지역톡에서 육아·생활 질문과 투표를 읽고 참여하세요. 아이와 갈 장소나 특정 건물이 궁금할 때는 건물톡에서도 대화를 살펴볼 수 있습니다.</p><div class="detail-strip"><span>지역톡</span><span>건물톡</span></div></div></article>
-          <article class="experience-card"><div class="card-index"><span>03 / 지금썰</span><ion-icon name="newspaper-outline" aria-hidden="true"></ion-icon></div><div><h3>새로운 관점이<br>필요할 때.</h3><p>추천 피드와 급상승 글에서 관심 있는 지역과 건물의 이야기를 만나보세요.</p><div class="detail-strip"><span>추천 피드</span><span>급상승</span></div></div></article>
-        </div>
-        <aside class="sos-panel" id="sos" aria-labelledby="sos-title">
-          <div><span class="eyebrow">SOS / 선택형 도움 요청</span><h3 id="sos-title">질문을 올릴 때,<br>SOS 알림을 요청할 수 있어요.</h3></div>
-          <div><p>새 글을 쓸 때 한 번 선택할 수 있는 옵션입니다. 앱에는 ‘관심지역 이웃’과 ‘학부모 이웃’ 선택지가 있지만, 현재는 제한된 수신자에게만 알림을 보내며 화면에서 고른 대상에게 전달되거나 답변이 온다고 보장할 수 없습니다.</p><small>SOS는 긴급 신고·구조 서비스가 아닙니다.</small></div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section flow" id="how-it-works" aria-labelledby="flow-title">
-      <div class="container">
-        <div class="section-heading"><span class="eyebrow">EXPLORE WITH CONTEXT</span><h2 id="flow-title">관심의 기준을 더 세밀하게.</h2><p>날짜, 지역, 분야와 시설 유형. 필요한 맥락으로 정보를 좁혀보세요.</p></div>
-        <div class="flow-list">
-          <div class="flow-row"><span>01</span><h3>프로그램을 찾을 때</h3><div class="flow-copy"><p>알쓸픽에서 지역, 모집 상태, 비용, 분야, 참여 대상을 골라보세요. 캘린더에는 프로그램 시작과 모집 마감 일정이 표시됩니다. 공식 신청 링크가 제공된 경우에만 상세 화면에서 이동할 수 있습니다.</p><div class="flow-tags" aria-label="프로그램 탐색 기준"><span>지역</span><span>모집중</span><span>무료</span><span>분야 · 대상</span></div></div></div>
-          <div class="flow-row"><span>02</span><h3>아이와 갈 곳을 찾을 때</h3><div class="flow-copy"><p>육아히든카드 지도에서 지역과 시설 유형을 선택해 장소를 찾고, 목록에서 이름과 주소를 확인하세요. 육아히든카드는 캘린더가 아닌 지도에서 탐색합니다.</p><div class="flow-tags" aria-label="육아 장소 탐색 기준"><span>지역</span><span>시설 유형</span><span>지도 · 장소 상세</span></div></div></div>
-          <div class="flow-row"><span>03</span><h3>새 소식을 살펴볼 때</h3><div class="flow-copy"><p>부동산뉴스는 정책·시장·지역 분류로, 청약정보는 공급 유형과 접수 기간으로 살펴보세요. 알쓸픽의 캘린더와 지도 보기를 오가며 찾을 수 있습니다.</p><div class="flow-tags" aria-label="뉴스와 청약 탐색 기준"><span>기사 분류</span><span>공급 유형</span><span>청약접수 기간</span></div></div></div>
-          <div class="flow-row"><span>04</span><h3>이웃의 경험이 궁금할 때</h3><div class="flow-copy"><p>이웃톡은 지역별 질문과 투표, 건물별 대화를 나눠 보여줍니다. 대화와 지도 보기를 전환하고, 지금썰의 추천 피드와 급상승 글에서 관심 있는 이야기로 이어가세요.</p><div class="flow-tags" aria-label="이웃 이야기 탐색 방식"><span>지역톡 · 건물톡</span><span>질문 · 투표</span><span>대화 · 지도</span></div></div></div>
-        </div>
-        <p class="flow-note">표시되는 정보와 신청 링크는 지역, 수집 자료, 제공 상태에 따라 달라질 수 있습니다.</p>
-      </div>
-    </section>
-
-    <section class="section questions" aria-labelledby="questions-title">
-      <div class="container">
-        <div class="section-heading"><span class="eyebrow">GOOD TO KNOW</span><h2 id="questions-title">자주 묻는 질문</h2></div>
-        <div class="faq">
-          <div class="faq-item"><h3>학부모만 이용할 수 있나요?</h3><p>아니요. 학부모 중심의 질문과 경험을 나누지만, 관심 있는 지역의 정보와 이웃 이야기는 누구나 살펴볼 수 있습니다. 건물 탐색도 선택 사항입니다.</p></div>
-          <div class="faq-item"><h3>육아히든카드는 어디서 보나요?</h3><p>알쓸픽에서 육아히든카드를 선택하면 아이와 갈 만한 장소를 지도에서 확인할 수 있습니다.</p></div>
-          <div class="faq-item"><h3>위치 정보는 언제 사용하나요?</h3><p>위치 접근을 허용하면 지도에서 현재 위치를 표시하고 주변 정보를 찾는 데 사용합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인하세요.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="download" id="download" aria-labelledby="download-title">
-      <div class="container"><span class="eyebrow">어디사니에서 시작하세요</span><h2 id="download-title">아이와 함께하는 지역,<br>정보와 이야기를 한곳에.</h2><p>육아·생활 정보와 학부모 중심의 경험을 어디사니에서 만나보세요.</p>
-        <div class="store-links"><a class="store-link" href="https://apps.apple.com/kr/app/%EC%96%B4%EB%94%94%EC%82%AC%EB%8B%88/id6757377187" aria-label="App Store에서 어디사니 다운로드"><ion-icon name="logo-apple" aria-hidden="true"></ion-icon><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-link" href="https://play.google.com/store/apps/details?id=com.eodisani.app.insung&amp;hl=ko" aria-label="Google Play에서 어디사니 다운로드"><ion-icon name="logo-google-playstore" aria-hidden="true"></ion-icon><span><small>Get it on</small><strong>Google Play</strong></span></a></div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="container footer-content"><p class="copyright">© 2026 Eodisani. All rights reserved.</p><nav class="footer-links" aria-label="법적 고지와 고객 지원"><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="support.html">고객지원</a><a href="contact.html">문의하기</a></nav></div></footer>
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+      <p>그동안 어디사니에서 이웃의 질문에 답해 주시고, 우리 동네의 소중한 정보를 나눠 주셔서 감사합니다.</p>
+      <section>
+        <h2 id="save-title">필요한 자료를 미리 저장해 주세요</h2>
+        <p id="save-copy">종료 시각 전까지 내가 쓴 글과 댓글은 복사하고, 보관함과 즐겨찾기에서 필요한 내용은 화면을 캡처해 주세요.</p>
+        <p>종료 후에는 로그인과 자료 조회가 중단됩니다. 탈퇴 후 30일이 지나지 않았더라도 종료 시각부터는 앱에서 계정을 복구할 수 없습니다.</p>
+      </section>
+      <section>
+        <h2>개인정보 처리</h2>
+        <p>서비스 종료로 더 이상 필요하지 않은 개인정보는 지체 없이 파기합니다. 법령에 따라 보관해야 하는 정보는 별도로 관리하고 보관 기간이 끝나면 파기합니다.</p>
+      </section>
+      <section>
+        <h2>종료 후에도 문의하실 수 있습니다</h2>
+        <p>서비스 종료와 개인정보 열람·삭제에 관한 문의는 이메일로 보내 주세요. 비밀번호나 인증번호는 보내지 마세요.</p>
+        <a class="mail" href="mailto:song22861@naver.com">song22861@naver.com</a>
+      </section>
+    </main>
+    <footer>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="support.html">고객지원</a>
+    </footer>
+  </div>
+  <script>
+    const end = Date.parse(document.querySelector('time').dateTime);
+    function updateNotice() {
+      if (Date.now() < end) return;
+      document.getElementById('save-title').textContent = '서비스 이용이 종료되었습니다';
+      document.getElementById('save-copy').hidden = true;
+    }
+    updateNotice();
+    const remaining = end - Date.now();
+    if (remaining > 0 && remaining < 2147483647) window.setTimeout(updateNotice, remaining);
+    window.addEventListener('pageshow', updateNotice);
+    document.addEventListener('visibilitychange', updateNotice);
+  </script>
 </body>
 </html>
